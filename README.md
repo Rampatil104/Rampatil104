@@ -72,7 +72,7 @@ A passionate Computer Engineering diploma student from India who loves coding, U
 
 ### 🧩 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rampatil104&layout=compact&langs_count=8&theme=radical&title_color=61DAFB&text_color=C8E1FF&bg_color=0,091519,000000&border_color=3a8296&hide_border=false&custom_title=Most%20Used%20Languages" height="170em"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rampatil104&layout=compact&langs_count=8&theme=radical&title_color=61DAFB&text_color=C8E1FF&bg_color=0,091519,000000&border_color=3a8296&cache_seconds=1800)
 
 ---
 
